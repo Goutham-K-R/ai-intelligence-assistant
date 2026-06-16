@@ -1,0 +1,51 @@
+# Environment variables
+
+.env
+.env.local
+
+# Python
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+
+venv/
+.venv/
+env/
+
+# Distribution / packaging
+
+build/
+dist/
+*.egg-info/
+
+# Logs
+
+*.log
+
+# IDE
+
+.vscode/
+.idea/
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# Testing
+
+.pytest_cache/
+.coverage
+
+# Secrets
+
+secrets.json
+credentials.json
+
+# Generated files
+
+reports/
+output/
