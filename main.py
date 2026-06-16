@@ -194,7 +194,7 @@ def generate_intelligence_report(news, jobs, tools, research):
     """
 
     try:
-        model = genai.GenerativeModel('gemini-2.5-flash')
+        model = genai.GenerativeModel('gemini-2.5-flash-lite')
         response = model.generate_content(prompt)
         return response.text
     except Exception as e:
